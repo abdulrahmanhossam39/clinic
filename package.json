@@ -1,0 +1,15 @@
+{
+  "name": "clinic",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "build": "next build",
+    "start": "node server.js --prod"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}

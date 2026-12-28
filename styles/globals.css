@@ -1,0 +1,40 @@
+:root { --navy: #102a43; --teal: #0f766e; --mint: #e6f4f1; --gray: #52667a; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--navy);
+  background: #f7fafa;
+}
+a { color: var(--teal); text-decoration: none; }
+a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+header { background: #fff; border-bottom: 1px solid #dde7e7; }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-block: 16px; }
+.brand { font-size: 1.2rem; font-weight: 700; color: var(--navy); }
+.brand span { background: var(--teal); color: #fff; border-radius: 6px; padding: 0 8px; margin-right: 6px; }
+nav { display: flex; gap: 24px; }
+nav a { color: var(--gray); border-bottom: 2px solid transparent; }
+nav a:hover, nav a.active { color: var(--teal); border-color: var(--teal); }
+
+main.wrap { min-height: calc(100vh - 140px); padding-block: 48px; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; margin: 0 0 8px; }
+.muted { color: var(--gray); margin-top: 0; }
+
+.hero { background: var(--mint); border-radius: 20px; padding: 80px 24px; text-align: center; }
+.hero p { font-size: 1.2rem; color: var(--gray); }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.button { padding: 12px 32px; border-radius: 8px; border: 2px solid var(--teal); background: var(--teal); color: #fff; font-weight: 600; }
+.button.outline { background: transparent; color: var(--teal); }
+
+.grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.card { background: #fff; border: 1px solid #dde7e7; border-top: 4px solid var(--teal); border-radius: 12px; padding: 24px; }
+.card h2 { font-size: 1.2rem; margin: 0; }
+.card p { color: var(--gray); margin-bottom: 0; }
+dt { color: var(--gray); font-size: 0.9rem; }
+dd { margin: 0 0 20px; font-size: 1.15rem; font-weight: 600; }
+dd:last-child { margin-bottom: 0; }
+
+footer { text-align: center; padding: 20px; color: var(--gray); font-size: 0.9rem; }
